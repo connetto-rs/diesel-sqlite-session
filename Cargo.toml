@@ -34,7 +34,7 @@ libsqlite3-sys = { version = ">=0.37, <0.42", features = ["bundled", "session"] 
 
 # WASM targets: use sqlite-wasm-rs
 [target.'cfg(all(target_family = "wasm", target_os = "unknown"))'.dependencies]
-sqlite-wasm-rs = { version = ">=0.5, <0.7", default-features = false }
+sqlite-wasm-rs = ">=0.5, <0.8"
 
 [dev-dependencies]
 diesel = { version = "2.4", features = ["sqlite"] }

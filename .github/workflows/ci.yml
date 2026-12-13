@@ -70,7 +70,7 @@ jobs:
       - name: Check benchmarks compile
         run: cargo test --benches --no-run
 
-  # WASM tests, against both `sqlite-wasm-rs` releases the crate accepts
+  # WASM tests, against `sqlite-wasm-rs` 0.6 and 0.5
   wasm:
     name: WASM Tests (sqlite-wasm-rs ${{ matrix.sqlite-wasm-rs }})
     runs-on: ubuntu-26.04
